@@ -707,7 +707,4 @@ terraform destroy
 
 ---
 
-## License
-
-This project is provided for learning and demonstration purposes.
 # Scalable-Web-Application-Deployment-on-AWS
